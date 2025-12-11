@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: weather_data
+    description: "Source data for weather measurements"
+    database: db
+    tables:
+      - name: weather_records
+        coulmns:
+          - name: id
+          - name: city_name
+          - name: TEMPERATURE
+          - name: WEATHER_DESCRIPTION
+          - name: WIND_SPEED
+          - name: INSRTED_AT
+          - name: UTC_OFFSET
